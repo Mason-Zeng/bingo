@@ -2,7 +2,7 @@
 // Player names are never translated.
 export const STRINGS = {
   en: {
-    title: 'Bingo',
+    title: 'Ultimate Bingo',
     subtitle: 'Find someone who matches each square and write their name in it. Fill the whole card to win!',
     toggle: '中文',
     toggleLabel: 'Switch to Chinese',
@@ -19,7 +19,7 @@ export const STRINGS = {
     cancel: 'Cancel',
   },
   zh: {
-    title: '宾果',
+    title: '终极宾果',
     subtitle: '找到符合每个格子描述的人，并写下他们的名字。填满整张卡片即可获胜！',
     toggle: 'English',
     toggleLabel: '切换到英文',

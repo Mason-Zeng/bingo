@@ -28,7 +28,7 @@ export const STRINGS = {
     progress: (n) => `已填 ${n} / 25 格`,
     bingo: '宾果！你填满了整张卡片！🎉',
     tapHint: '点击格子添加名字',
-    free: '免费',
+    free: '自由格',
     enterName: '谁符合这一条？',
     namePlaceholder: '输入名字',
     save: '保存',
